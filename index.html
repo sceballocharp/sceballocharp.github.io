@@ -1,186 +1,53 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sceballocharp | Research Projects</title>
-    <meta
-      name="description"
-      content="A portfolio of neuroscience, olfaction, behavior, and analysis projects."
-    >
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Go to top">Sceballocharp</a>
-      <nav aria-label="Main navigation">
-        <a href="#projects">Projects</a>
-        <a href="#methods">Methods</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">Neuroscience / behavior / olfaction</p>
-          <h1 id="hero-title">Research projects in olfactory perception and neural activity</h1>
-          <p>
-            A concise portfolio of analysis code, experimental designs, and visual summaries
-            from work on odor-guided behavior, artificial stimulation, and two-photon data.
-          </p>
-          <div class="hero-actions">
-            <a class="button primary" href="#projects">View projects</a>
-            <a class="button secondary" href="https://github.com/sceballocharp">GitHub profile</a>
-          </div>
-        </div>
-        <figure class="hero-figure">
-          <img
-            src="assets/olfactory-bulb-schematic.png"
-            alt="Schematic showing odor presentation, olfactory bulb activity, and perception."
-          >
-          <figcaption>From odor presentation to perceived odor-like stimulation.</figcaption>
-        </figure>
-      </section>
-
-      <section class="section intro" aria-label="Portfolio overview">
-        <div>
-          <h2>What This Site Collects</h2>
-          <p>
-            The projects below are drawn from the local research folders in this workspace.
-            Each entry highlights the scientific question, the analysis surface, and the type
-            of outputs already present in the project directory.
-          </p>
-        </div>
-        <dl class="stats">
-          <div>
-            <dt>4</dt>
-            <dd>featured project folders</dd>
-          </div>
-          <div>
-            <dt>Python</dt>
-            <dd>analysis and visualization workflows</dd>
-          </div>
-          <div>
-            <dt>GitHub Pages</dt>
-            <dd>static hosting-ready site</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section class="section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <p class="eyebrow">Selected work</p>
-          <h2 id="projects-title">Projects</h2>
-        </div>
-
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-kicker">Two-photon behavior</div>
-            <h3>Biasing Behavior</h3>
-            <p>
-              Analysis of morphing odor behavior and perturbation experiments, combining
-              behavioral choices with olfactory bulb imaging summaries.
-            </p>
-            <ul>
-              <li>Sigmoid and threshold analysis</li>
-              <li>Behavior-imaging integration</li>
-              <li>Figure generation notebooks</li>
-            </ul>
-            <a href="https://github.com/sceballocharp">Add repository link</a>
-          </article>
-
-          <article class="project-card featured">
-            <img
-              src="assets/dmts-light-odors.png"
-              alt="DMTS analysis figure with behavioral distributions and olfactory bulb maps."
-            >
-            <div class="project-kicker">Artificial stimulation</div>
-            <h3>DMTS</h3>
-            <p>
-              Delayed match-to-sample analysis for light-sequence and single-spot experiments,
-              including learning curves, Euclidean-distance summaries, and sequence comparisons.
-            </p>
-            <ul>
-              <li>Learning curve summaries</li>
-              <li>Single-spot and sequence analyses</li>
-              <li>Perceptual-distance metrics</li>
-            </ul>
-            <a href="https://github.com/sceballocharp">Add repository link</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-kicker">Psychophysics</div>
-            <h3>Detection Thresholds</h3>
-            <p>
-              Behavioral analysis for odor detection across flows, dilutions, and odor sets,
-              with visualization notebooks and all-mouse summary figures.
-            </p>
-            <ul>
-              <li>Threshold estimation</li>
-              <li>Multi-flow behavioral comparison</li>
-              <li>All-mouse aggregate plots</li>
-            </ul>
-            <a href="https://github.com/sceballocharp">Add repository link</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-kicker">Stimulus calibration</div>
-            <h3>Intensity Matching</h3>
-            <p>
-              Workflows for matching odor intensity and morphing conditions, using behavioral
-              summaries to compare stimulus spaces and proposed experimental plans.
-            </p>
-            <ul>
-              <li>Behavioral JSON summaries</li>
-              <li>Intensity comparison figures</li>
-              <li>Experiment planning artifacts</li>
-            </ul>
-            <a href="https://github.com/sceballocharp">Add repository link</a>
-          </article>
-        </div>
-      </section>
-
-      <section class="section methods" id="methods" aria-labelledby="methods-title">
-        <div class="section-heading">
-          <p class="eyebrow">Shared toolkit</p>
-          <h2 id="methods-title">Methods and Code</h2>
-        </div>
-        <div class="method-list">
-          <article>
-            <h3>Behavioral analysis</h3>
-            <p>Reusable Python objects for olfactory behavior, DMTS sessions, odor definitions, sniffing, and plots.</p>
-          </article>
-          <article>
-            <h3>Imaging workflows</h3>
-            <p>Two-photon mapping and behavior modules for connecting neural activity to stimulus-driven decisions.</p>
-          </article>
-          <article>
-            <h3>Visualization notebooks</h3>
-            <p>Notebook-driven summaries for figures, calibration plots, learning curves, and project updates.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section contact" id="contact" aria-labelledby="contact-title">
-        <div>
-          <p class="eyebrow">Next step</p>
-          <h2 id="contact-title">Publish With GitHub Pages</h2>
-          <p>
-            This static site can be hosted from a repository named
-            <code>sceballocharp.github.io</code>. Once pushed, GitHub Pages will publish it
-            at <code>https://sceballocharp.github.io</code>.
-          </p>
-        </div>
-        <button class="button primary" id="copy-repo-name" type="button">Copy repo name</button>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <span>Built for GitHub Pages.</span>
-      <span>Last updated 2026-08-12.</span>
-    </footer>
-
-    <script src="script.js"></script>
-  </body>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SC</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            line-height: 1.6;
+            margin: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        nav {
+            background-color: #333;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        nav ul li a:hover {
+            color: #ddd;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="publications.html">Publications</a></li>
+        </ul>
+    </nav>
+    <h1>Welcome to My Site</h1>
+    <p>This is my personal GitHub Pages site.</p>
+</body>
 </html>
